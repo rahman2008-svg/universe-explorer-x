@@ -1,0 +1,6 @@
+{
+  "name": "Universe Explorer X",
+  "description": "Explore the Universe in your pocket: 3D interactive orbits, custom planet builder, astronaut training, physics simulations, space station editor, and rich space libraries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
